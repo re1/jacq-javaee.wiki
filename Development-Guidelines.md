@@ -4,4 +4,4 @@ This page temporarily contains development guidelines for the JACQ project, espe
 
 ## JPA
 
-- **JPA** mapping **annotations** are added **to properties** over methods for readability.
+- **JPA** mapping **annotations** are added **to fields** over methods for readability.
